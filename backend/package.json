@@ -1,0 +1,19 @@
+{
+  "name": "cardapio-digital-backend",
+  "version": "1.0.0",
+  "description": "API REST em memória para um cardápio digital de lanchonete",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
